@@ -1,0 +1,10 @@
+serviceAccount.json
+.env
+*.log
+*.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+collector.py
+firestore_rest.py
